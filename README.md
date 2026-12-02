@@ -31,6 +31,7 @@
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0169-majority-element](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0268-missing-number) |
@@ -42,6 +43,7 @@
 | ------- |
 | [0088-merge-sorted-array](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0148-sort-list) |
+| [0169-majority-element](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0349-intersection-of-two-arrays) |
@@ -64,6 +66,7 @@
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0169-majority-element) |
 | [0451-sort-characters-by-frequency](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0451-sort-characters-by-frequency) |
 | [0945-minimum-increment-to-make-array-unique](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0945-minimum-increment-to-make-array-unique) |
 ## Array
@@ -77,6 +80,7 @@
 | [0088-merge-sorted-array](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0090-subsets-ii) |
 | [0130-surrounded-regions](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0130-surrounded-regions) |
+| [0169-majority-element](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0169-majority-element) |
 | [0200-number-of-islands](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0200-number-of-islands) |
 | [0216-combination-sum-iii](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0216-combination-sum-iii) |
 | [0268-missing-number](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0268-missing-number) |
@@ -160,6 +164,7 @@
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0148-sort-list) |
+| [0169-majority-element](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0169-majority-element) |
 ## Merge Sort
 |  |
 | ------- |
@@ -290,4 +295,8 @@
 | ------- |
 | [0268-missing-number](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0349-intersection-of-two-arrays) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
