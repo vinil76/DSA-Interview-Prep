@@ -15,6 +15,7 @@
 | [0541-reverse-string-ii](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0541-reverse-string-ii) |
 | [0876-middle-of-the-linked-list](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0876-middle-of-the-linked-list) |
 | [0948-bag-of-tokens](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0948-bag-of-tokens) |
+| [1679-max-number-of-k-sum-pairs](https://github.com/vinil76/DSA-Interview-Prep/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/vinil76/DSA-Interview-Prep/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/vinil76/DSA-Interview-Prep/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/vinil76/DSA-Interview-Prep/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -40,6 +41,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0349-intersection-of-two-arrays) |
 | [0451-sort-characters-by-frequency](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0451-sort-characters-by-frequency) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [1679-max-number-of-k-sum-pairs](https://github.com/vinil76/DSA-Interview-Prep/tree/master/1679-max-number-of-k-sum-pairs) |
 ## Sorting
 |  |
 | ------- |
@@ -56,6 +58,7 @@
 | [0945-minimum-increment-to-make-array-unique](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0945-minimum-increment-to-make-array-unique) |
 | [0948-bag-of-tokens](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0948-bag-of-tokens) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [1679-max-number-of-k-sum-pairs](https://github.com/vinil76/DSA-Interview-Prep/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/vinil76/DSA-Interview-Prep/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
 ## Heap (Priority Queue)
 |  |
@@ -101,6 +104,7 @@
 | [0994-rotting-oranges](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0994-rotting-oranges) |
 | [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/vinil76/DSA-Interview-Prep/tree/master/1013-partition-array-into-three-parts-with-equal-sum) |
 | [1020-number-of-enclaves](https://github.com/vinil76/DSA-Interview-Prep/tree/master/1020-number-of-enclaves) |
+| [1679-max-number-of-k-sum-pairs](https://github.com/vinil76/DSA-Interview-Prep/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/vinil76/DSA-Interview-Prep/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/vinil76/DSA-Interview-Prep/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/vinil76/DSA-Interview-Prep/tree/master/2149-rearrange-array-elements-by-sign) |
