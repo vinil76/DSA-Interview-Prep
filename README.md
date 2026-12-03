@@ -4,6 +4,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0015-3sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0088-merge-sorted-array](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0088-merge-sorted-array) |
@@ -45,6 +46,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0015-3sum) |
 | [0088-merge-sorted-array](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0169-majority-element) |
@@ -78,6 +80,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0001-two-sum) |
+| [0015-3sum](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0039-combination-sum](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0040-combination-sum-ii) |
