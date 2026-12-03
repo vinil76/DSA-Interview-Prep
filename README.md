@@ -84,6 +84,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0039-combination-sum](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0040-combination-sum-ii) |
+| [0053-maximum-subarray](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0055-jump-game) |
 | [0078-subsets](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0088-merge-sorted-array) |
@@ -124,6 +125,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0055-jump-game) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0377-combination-sum-iv](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0377-combination-sum-iv) |
@@ -174,6 +176,7 @@
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0053-maximum-subarray) |
 | [0148-sort-list](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0169-majority-element) |
 ## Merge Sort
