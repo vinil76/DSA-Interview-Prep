@@ -31,6 +31,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0001-two-sum) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0169-majority-element](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0205-isomorphic-strings) |
@@ -73,6 +74,7 @@
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0039-combination-sum](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0040-combination-sum-ii) |
