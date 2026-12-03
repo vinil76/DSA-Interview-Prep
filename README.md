@@ -17,6 +17,7 @@
 | [0948-bag-of-tokens](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0948-bag-of-tokens) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/vinil76/DSA-Interview-Prep/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/vinil76/DSA-Interview-Prep/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/vinil76/DSA-Interview-Prep/tree/master/2149-rearrange-array-elements-by-sign) |
 ## String
 |  |
 | ------- |
@@ -100,6 +101,7 @@
 | [1020-number-of-enclaves](https://github.com/vinil76/DSA-Interview-Prep/tree/master/1020-number-of-enclaves) |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/vinil76/DSA-Interview-Prep/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/vinil76/DSA-Interview-Prep/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/vinil76/DSA-Interview-Prep/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Backtracking
 |  |
 | ------- |
@@ -299,4 +301,8 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0169-majority-element) |
+## Simulation
+|  |
+| ------- |
+| [2149-rearrange-array-elements-by-sign](https://github.com/vinil76/DSA-Interview-Prep/tree/master/2149-rearrange-array-elements-by-sign) |
 <!---LeetCode Topics End-->
