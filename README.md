@@ -31,6 +31,7 @@
 | [0424-longest-repeating-character-replacement](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0424-longest-repeating-character-replacement) |
 | [0451-sort-characters-by-frequency](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0451-sort-characters-by-frequency) |
 | [0541-reverse-string-ii](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0541-reverse-string-ii) |
+| [1358-number-of-substrings-containing-all-three-characters](https://github.com/vinil76/DSA-Interview-Prep/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/vinil76/DSA-Interview-Prep/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 ## Hash Table
 |  |
@@ -46,6 +47,7 @@
 | [0424-longest-repeating-character-replacement](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0424-longest-repeating-character-replacement) |
 | [0451-sort-characters-by-frequency](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0451-sort-characters-by-frequency) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [1358-number-of-substrings-containing-all-three-characters](https://github.com/vinil76/DSA-Interview-Prep/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/vinil76/DSA-Interview-Prep/tree/master/1679-max-number-of-k-sum-pairs) |
 ## Sorting
 |  |
@@ -326,4 +328,5 @@
 | ------- |
 | [0076-minimum-window-substring](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0076-minimum-window-substring) |
 | [0424-longest-repeating-character-replacement](https://github.com/vinil76/DSA-Interview-Prep/tree/master/0424-longest-repeating-character-replacement) |
+| [1358-number-of-substrings-containing-all-three-characters](https://github.com/vinil76/DSA-Interview-Prep/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 <!---LeetCode Topics End-->
