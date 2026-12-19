@@ -1,24 +1,22 @@
 class Solution {
-    public void f(int index,int[] nums,List<Integer> temp,List<List<Integer>> ans){
+    public void subset(int index,int[] nums,List<List<Integer>> ans,List<Integer> temp){
         if(index >= nums.length){
             ans.add(new ArrayList<>(temp));
             return;
         }
 
-        //Include 
-         temp.add(nums[index]);
-        f(index + 1,nums,temp,ans);
+        temp.add(nums[index]);
+        subset(index + 1,nums,ans,temp);
 
-        //Backtrack
         temp.remove(temp.size() - 1);
-
-        //Exclude
-        f(index + 1,nums,temp,ans);
+        subset(index + 1,nums,ans,temp);
     }
     public List<List<Integer>> subsets(int[] nums) {
         List<List<Integer>> ans = new ArrayList<>();
-        f(0,nums,new ArrayList<>(),ans);
+        List<Integer> temp = new ArrayList<>();
 
-        return ans;       
+        subset(0,nums,ans,temp);
+
+        return ans;
     }
 }
