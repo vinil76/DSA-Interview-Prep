@@ -1,31 +1,30 @@
 class Solution {
-    public void f(int index,int[] candidates, int target,List<Integer> ls,List<List<Integer>> ans){
-        if(target == 0){
-            ans.add(new ArrayList<>(ls));
-            return;
-        }
-        if(index >= candidates.length || target < 0){
+    public void combination(int index,int[] candidates,List<List<Integer>> ans,List<Integer> temp,int sum,int target){
+        if(sum > target || index >= candidates.length){
             return;
         }
 
-        //Include
+        if(sum == target){
+            ans.add(new ArrayList<>(temp));
+            return;
+        }
 
-        ls.add(candidates[index]);
-        target -= candidates[index];
-        f(index,candidates,target,ls,ans);
+        temp.add(candidates[index]);
+        sum += candidates[index];
 
-        //Backtrack
-        ls.remove(ls.size() - 1);
-        target += candidates[index];
+        combination(index,candidates,ans,temp,sum,target);
 
-        //Exclude
-        f(index + 1,candidates,target,ls,ans);
+        temp.remove(temp.size() - 1);
+        sum -= candidates[index];
 
+        combination(index + 1,candidates,ans,temp,sum,target);
     }
     public List<List<Integer>> combinationSum(int[] candidates, int target) {
         List<List<Integer>> ans = new ArrayList<>();
-        f(0,candidates,target,new ArrayList<>(),ans);
+        List<Integer> temp = new ArrayList<>();
 
-        return ans;       
+        combination(0,candidates,ans,temp,0,target);
+
+        return ans;
     }
 }
